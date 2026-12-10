@@ -1,0 +1,19 @@
+# Build output and downloaded libraries (build.ps1 / build.sh fetch them)
+build/
+lib/
+bin/
+
+# Local database (created on first start)
+data/
+*.db
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Internal process notes
+docs/surec/
